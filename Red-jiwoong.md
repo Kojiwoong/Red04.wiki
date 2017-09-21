@@ -23,9 +23,6 @@ Angular는 자바스크립트로 만든 client 측 MVC/MVVM 프레임워크로 �
   
 |    
 |  
-|  
-|  
-|  
 *Polymer*
 ![Polymer1](https://i.imgur.com/Epb1rIK.png)
 -Polymer란?  
@@ -36,4 +33,6 @@ Polymer는 사용자가 재사용 할 수 있고 캡슐화 된 HTML 요소를 �
 
 ![Polymer2](https://i.imgur.com/FpJplcG.png)
 
-[Polymer](https://github.com/Polymer/polymer)
+[Polymer](https://github.com/Polymer/polymer)  
+|  
+|  
