@@ -83,7 +83,7 @@ Firebase는 앱 개발, 성장 및 수익 창출에 도움이되는 통합 도�
 
 *Go Programming Language*
 ![Go](https://i.imgur.com/QvAUASg.png)
--Go란?
+-Go란?  
 간단하고 안정적이며 효율적인 소프트웨어를 쉽게 만들 수있는 오픈 소스 프로그래밍 언어입니다.  
   
 Go 프로그래밍 언어는 프로그래머의 생산성 향상을위한 오픈 소스 프로젝트입니다.  
