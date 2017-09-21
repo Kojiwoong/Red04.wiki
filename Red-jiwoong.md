@@ -17,7 +17,7 @@ Angular는 자바스크립트로 만든 client 측 MVC/MVVM 프레임워크로 �
 
 
 ![Angular2](https://i.imgur.com/Fn39dWO.png)
-다음은 위 사진에 있는 파란글씨로 쓰여진 사이트들의 링크입니다.
+다음은 위 사진에 있는 파란글씨로 쓰여진 사이트들의 링크입니다.  
 [Angular](https://github.com/angular/angular)  
 [Angular Material](https://github.com/angular/material2)  
 [Angular JS](https://github.com/angular/angular.js)   
