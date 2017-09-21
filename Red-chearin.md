@@ -30,15 +30,14 @@ Mozilla는 Netscape가 시작한 오픈소스 브라우저 프로젝트이다. �
 [출처](http://egloos.zum.com/tactlee/v/1579303)
 
 
-다음은 오픈소스를 이용한 소프트웨어에 대한 논문이다.
--오픈소스 GIS 및 객체기반 수문모형을 활용한 수자원 기술 SW
+5. 오픈소스 GIS 및 객체기반 수문모형을 활용한 수자원 기술 SW
 ![](http://www.ndsl.kr/ndsl/commons/util/ndslOriginalView.do?cn=JAKO201631641549775&dbt=JAKO&oCn=JAKO201631641549775)
 
 [논문출처](http://www.ndsl.kr/ndsl/commons/util/ndslOriginalView.do?cn=JAKO201631641549775&dbt=JAKO&oCn=JAKO201631641549775)
 
 
 
--오픈 소스 프레임워크를 활용한 검색엔진 구현
+6. 오픈 소스 프레임워크를 활용한 검색엔진 구현
 ![](http://www.ndsl.kr/ndsl/commons/util/ndslOriginalView.do?cn=JAKO201510534325310&dbt=JAKO&oCn=JAKO201510534325310)
 
 [논문출처](http://www.ndsl.kr/ndsl/commons/util/ndslOriginalView.do?cn=JAKO201510534325310&dbt=JAKO&oCn=JAKO201510534325310)
