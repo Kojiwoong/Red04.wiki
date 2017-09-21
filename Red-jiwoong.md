@@ -38,8 +38,8 @@ Polymer는 사용자가 재사용 할 수 있고 캡슐화 된 HTML 요소를 �
 ![Polymer2](https://i.imgur.com/FpJplcG.png)
 
 [Polymer](https://github.com/Polymer/polymer)  
-|  
-|
+  
+  
 *Chromium*
 
 -Chromium이란?
