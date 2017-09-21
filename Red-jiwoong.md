@@ -67,3 +67,12 @@ Kubernetes는 여러 호스트에서 컨테이너 화 된 응용 프로그램을
   
 ***  
   
+*Firebase SDK*
+![Firebase1](https://i.imgur.com/PH1xVJC.png)
+-Firebase SDK란?
+고품질 앱을 개발하고 사용자 기반을 확대하며 더 많은 수익을 올릴 수있는 도구를 갖춘 앱 개발 플랫폼입니다.  
+  
+Firebase는 앱 개발, 성장 및 수익 창출에 도움이되는 통합 도구를 제공하는 앱 개발 플랫폼입니다. Firebase SDK를 사용하면 여러 플랫폼에서 직관적이고 관용적 인 방식으로 Firebase 서비스에 액세스 할 수 있습니다.  
+  
+***
+
