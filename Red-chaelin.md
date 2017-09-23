@@ -7,16 +7,24 @@
   
   
   
-## * 오픈소스 소프트웨어의 사례
+## 1. 오픈소스 소프트웨어의 사례
 _Linux 커널_
 ***
-가장 대표적인 오픈소스 소프트웨어인 Linux라 하면 보통 'Linux 운영체제'를 통칭한다. 하지만 여기서는 명확한 설명을 위해 Linux 커널에 한정하기로 한다. 보통 RedHat, SusE, 그리고 한컴리눅스 등이 배포하는 Linux 운영체제에는 Linux 커널을 포함하여 많은 애플리케이션과 유틸리티로 구성되어 있다. 또 각 애플리케이션 및 유틸리티는 서로 다른 라이센스하에 배포되고 있다. Linux 커널은 토발즈가 최초로 개발했고, 이후 많은 사람들의 자발적 참여와 기여 덕택에 오늘날 가장 인기 있는 운영체제 중 하나가 되었다. 토발즈는 현재까지도 Linux 커널 개발의 중심에 있으며, Linux 개발 커뮤니티에는 수천 명의 개발자가 서로 협력하고 아이디어를 공유하며 Linux를 더 좋은 운영체제로 만들어가고 있다.
+가장 대표적인 오픈소스 소프트웨어인 Linux라 하면 보통 'Linux 운영체제'를 통칭한다. 하지만 여기서는 명확한 설명을 위해 Linux 커널에 한정하기로 한다. 보통 RedHat, SusE, 그리고 한컴리눅스 등이 배포하는 Linux 운영체제에는 Linux 커널을 포함하여 많은 애플리케이션과 유틸리티로 구성되어 있다. 또 각 애플리케이션 및 유틸리티는 서로 다른 라이센스하에 배포되고 있다. Linux 커널은 토발즈가 최초로 개발했고, 이후 많은 사람들의 자발적 참여와 기여 덕택에 오늘날 가장 인기 있는 운영체제 중 하나가 되었다. 토발즈는 현재까지도 Linux 커널 개발의 중심에 있으며, Linux 개발 커뮤니티에는 수천 명의 개발자가 서로 협력하고 아이디어를 공유하며 Linux를 더 좋은 운영체제로 만들어가고 있다.  
+Linux 커널은 GPL v2로 배포된다. 그런데 Linux 커널의 'COPYING' 파일에는 GPL v2 전문과 함께 다음과 같은 내용이 맨 위에 추가로 기재되어 있다.
+
+NOTE! This copyright does *not* cover user programs that use kernel services by normal system calls - this is merely considered normal use of the kernel, and does *not* fall under the heading of "derived work". Also note that the GPL below is copyrighted by the Free Software Foundation, but the instance of code that it refers to (the Linuxkernel) is copyrighted by me and others who actually wrote it. Also note that the only valid version of the GPL as far as the kernelis concerned is _this_ particular version of the license (ie v2, not v2.2 or v3.x or whatever), unless explicitly otherwise stated.
+
+정상적인 시스템 콜에 의해 커널 서비스를 이용하는 사용자 프로그램(user programs)은 GPL에 의해 배포하지 않아도 좋다는 뜻이다. 이와 같은 내용에 따라 Linux 커널을 기반으로 한 라이브러리나 응용프로그램은 GPL v2의 영향을 받지 않는 것이다. 그러나 Linux 커널은 커널의 기능을 커널 모듈이라는 형태로도 이용할 수 있는 인터페이스를 제공하는데, 이 커널 모듈도 위의 예외사항에 속하는지에 대한 논란이 계속되고 있다. 즉, Linux 커널 모듈도 모두 GPL v2로서 소스 코드를 공개해야 하는지, 아니면 독점 라이센스를 적용하여 소스 코드를 공개하지 않아도 되는지에 대한 논란이다. 이에 대해서는 Linux 커널 개발자들 사이에서도 의견이 갈리고 있다.
+최소한, www.kernel.org 에서 배포되는 공식 커널 버전을 기준으로 모듈 인터페이스를 임의로 수정하지 않은 상태에서 동작이 가능한, 자체 개발된 커널 모듈은 GPL이 아닐 수 있다고 주장할 수 있다. 그러나 모듈 인터페이스를 임의로 수정할 경우에는 설득력이 훨씬 약해지며, 커널 모듈이 GPL이냐 아니냐에 대한 논란은 매우 첨예하게 대립하고 있으므로, 커널 모듈은 모두 GPL이라고 가정하고 공개가 불가능한 부분은 사용자 프로그램(user program)에서 구현하는 것이 바람직하다.
+
   
   
 _Apache_
 ***
 Apache는 현재 가장 많이 이용되는 웹서버이다. 오늘날 Apache의 전신은 1995년까지 NCSA(National Center for Supercomputer Applications)에 의해 개발되었다. 이후 핵심 개발자인 Rob McCool를 포함 많은 개발자들이 NCSA를 떠나면서 NCSA 주도의 웹서버 개발이 정체되었다. 그래서 많은 웹마스터들은 스스로 필요한 기능을 개발하고 버그를 수정해나가야만 했다.
-이런 상황에서 소수의 몇몇 웹마스터들이 이메일과 정기적인 미팅을 통해 NCSA가 개발한 웹서버를 공식적으로 유지 보수하기 시작하였다. 이들은 자신들을 Apache Group이라 명명하였고, 오늘날 Apache Software Foundation의 근간이 되었다. Apache Software Foundation(ASF)은 1999년에 설립되었고 지금은 Apache 개발을 주도하고 있다.
+이런 상황에서 소수의 몇몇 웹마스터들이 이메일과 정기적인 미팅을 통해 NCSA가 개발한 웹서버를 공식적으로 유지 보수하기 시작하였다. 이들은 자신들을 Apache Group이라 명명하였고, 오늘날 Apache Software Foundation의 근간이 되었다. Apache Software Foundation(ASF)은 1999년에 설립되었고 지금은 Apache 개발을 주도하고 있다.  
+Apache 소프트웨어들은 현재 ASF에서 자체적으로 개발한 Apache License Version 2.0하에 배포되고 있다. Apache License에 따르면, 누구든 자유롭게 Apache 소프트웨어를 다운받아 부분 혹은 전체를 개인적 혹은 상업적 목적으로 이용할 수 있다. 또한, 재배포 시에도 원본 소스 코드 혹은 수정한 소스 코드를 반드시 포함시킬 것을 요구하지 않는다. 다만, 재배포하고자 할 경우에는 Apache License, Version 2.0을 포함시키고 ASF에 개발된 소프트웨어임을 명확히 밝힐 것을 요구한다. 아울러 ASF가 승인하지 않는 ASF 공식 마크를 임의로 사용할 수 없다.  
   
   
 _BIND_
@@ -28,7 +36,10 @@ BIND는 ISC에서 자체 개발한 라이센스를 적용하고 있으며, 개�
   
 _Mozilla Firefox_
 ***
-Mozilla는 Netscape가 시작한 오픈소스 브라우저 프로젝트이다. 이 프로젝트의 일원이었던 Dave Hyatt와 Blake Ross는 Netscape가 받고 있는 상업적 후원이 오히려 Mozilla 브라우저 개발에 악영향을 미친다고 믿었다. 그래서 이들은 실험적으로 Mozilla Project에서 파생한 작은 Firefox Project를 별도로 시작하여 핵심 기능을 갖춘 브라우저 개발에 착수하였다. 그런데 2003년 4월, Mozilla Foundation은 기존 Mozilla Project보다 오히려 Firefox Project에 더 전념할 계획을 밝혔다. 이후 Firefox Project는 몇 번 명칭이 바뀌는 과정을 거쳤다. 원래 Phoenix라 명명되었지만, Phoenix Technologies 사와 상표권 분쟁이 생겨 Firebird로 변경하였다. 하지만 Firebird 역시 Firebird란 무료 데이터베이스 소프트웨어 프로젝트로부터 거센 항의를 받았다. 결국 Mozilla Firebird로 다시 이름을 고쳤지만, 계속된 반발 때문에 2004년 2월 오늘날의 이름인 Mozilla Firefox로 다시 변경하였다. 
+Mozilla는 Netscape가 시작한 오픈소스 브라우저 프로젝트이다. 이 프로젝트의 일원이었던 Dave Hyatt와 Blake Ross는 Netscape가 받고 있는 상업적 후원이 오히려 Mozilla 브라우저 개발에 악영향을 미친다고 믿었다. 그래서 이들은 실험적으로 Mozilla Project에서 파생한 작은 Firefox Project를 별도로 시작하여 핵심 기능을 갖춘 브라우저 개발에 착수하였다. 그런데 2003년 4월, Mozilla Foundation은 기존 Mozilla Project보다 오히려 Firefox Project에 더 전념할 계획을 밝혔다. 이후 Firefox Project는 몇 번 명칭이 바뀌는 과정을 거쳤다. 원래 Phoenix라 명명되었지만, Phoenix Technologies 사와 상표권 분쟁이 생겨 Firebird로 변경하였다. 하지만 Firebird 역시 Firebird란 무료 데이터베이스 소프트웨어 프로젝트로부터 거센 항의를 받았다. 결국 Mozilla Firebird로 다시 이름을 고쳤지만, 계속된 반발 때문에 2004년 2월 오늘날의 이름인 Mozilla Firefox로 다시 변경하였다.  
+Firefox는 오픈소스 소프트웨어이며 현재 MPL, GPL, LGPL 세 가지 라이센스 하에 배포되고 있다. 이 세 가지 라이센스는 모두 공통적으로 누구나 소스 코드를 보고 수정하며 재배포하는 것을 허용한다. 원래 Firefox는 MPL에 의해 배포되었다. 그런데 파생물의 상업적 이용을 제한적으로 허락하는 MPL은 GPL 혹은 LGPL과 호환될 수 없기 때문에 FSF로 부터 많은 비난을 받았다. 이 문제를 해결하기 위해 Mozilla는 Firefox를 MPL, GPL, 그리고 LGPL하에 다시 라이센싱하였다.
+
+이후, 개발자들은 이 세 가지 라이센스 중 자신들의 목적에 가장 잘 부합하는 라이센스를 선택할 수 있게 되었다. 그런데 하나 유의할 점은, Firefox의 일부 상용 컴포넌트를 포함하고 있기 때문에, 이 상용 컴포넌트는 위에서 언급한 세 가지 라이센스의 적용을 받지 않는다. 대신, 이들은 Mozilla End User License Agreement(EULA)의 제한을 받고 있다.  
   
 [출처](http://egloos.zum.com/tactlee/v/1579303)  
   
@@ -59,7 +70,7 @@ IT 기술의 발전으로 인해 데이터 생산과 소비가 급격 하게 증
   
   
   
-## * 오픈소스 소프트웨어를 이용한 수익창출
+## 2. 오픈소스 소프트웨어를 이용한 수익창출
 오픈소스는 무료로 공개되어 있으며 누구나 개량이나 재배포가 가능한 소스 코드를 말한다. 무료로 공개되는 만큼 이를 이용해 수익을 창출할 수는 없다. 하지만 이런 오픈소스 소프트웨어를 다루는 빅스위치네트웍스(Big Switch Networks)가 수익 창출에 도전한 스토리가 밝혀져 눈길을 끈다.  
 빅스위치네트웍스는 몇 년 전 네트워크 컨트롤러인 플러드라이트(Floodlight)를 선보였다. 플러드라이트는 클라우드를 기반으로 한 소프트웨어로 무료와 상용 버전 2가지를 모두 제공했다. 이 회사 CEO 더글라스 머레이(Douglas Murray)는 고객에게 응용 프로그램을 만들 수 있는 환경을 제공하면서 오픈소스와 상용 소프트웨어를 모두 제공해왔다고 말한다. 그에 따르면 시간이 지날수록 많은 고객이 소스코드를 쓸 필요가 없는 완제품 형태인 상용 소프트웨어를 원한다는 걸 알았다는 설명이다.  
 올해 7월 21일 이 회사는 신제품인 빅클라우드패브릭(Big Cloud Fabric)을 발표했다. 미숙한 엔지니어라도 데이터센터를 통해 네트워크 자원을 할당하는 상용 소프트웨어다.  
@@ -72,7 +83,7 @@ IT 기술의 발전으로 인해 데이터 생산과 소비가 급격 하게 증
   
   
   
-## * 오픈소스의 활용 영역
+## 3. 오픈소스의 활용 영역
 기업이 오픈 소스 사용에서 라이센스를 준수하고, 기타 저작권과 관련한 사항을 침해 하지 않는다면 이를 활용하는데 별다른 제약은 없다.  
 오픈 소스의 활용은 3 단계로 이루어진다. 1 단계는 다양한 오픈 소스를 하나의 제품으로 패키징하여 배포하는 것이다. 리눅스 배포판을 만들어 파는 것이 여기에 해당한다. 2 단계는 오픈 소스를 기반으로 새로운 상용 소프트웨어를 만들어 판매하는 것이다. ACE(Adaptive Communication Environment)를 이용해서 범용적인 게임서버를 구축하는 것이 여기에 해당한다. 마지막 3 단계는 1 단계와 2 단계에서 만들어낸 산출물에 대한 서비스를 제공하는 것이다.  
 오픈 소스를 활용할 수 있는 일반적인 영역은 아래와 같다.  
