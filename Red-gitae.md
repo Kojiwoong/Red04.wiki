@@ -137,6 +137,7 @@ R은 통계 분석을 위해 개발한 언어이자, 소프트웨어 도구입�
 
 
 ## 4-1. 파이썬으로 작성된 자유-오픈 소스 소프트웨어 ##
+![python](http://post.phinf.naver.net/MjAxNzAzMjBfMTMg/MDAxNDg5OTc0OTA4NTc5.MlxC4uMWdri3ILIJNOppFYFDuJod-4KNvqBChlRJeOAg.PKc7J8GHgVjniEiihrLkz8S9-ICYUUM4VDgxZODGCoAg.JPEG/LG-CNS_오픈소스-데이터_2.jpg?type=w1200)
 파이썬으로 작성된 자유-오픈 소스 소프트웨어[편집]
 * 아나콘다(Anaconda)
 * 비트토렌트(BitTorrent)
@@ -150,4 +151,3 @@ R은 통계 분석을 위해 개발한 언어이자, 소프트웨어 도구입�
 * Trac
 * 장고 (웹 프레임워크)
 * 드롭박스(Dropbox)
-
