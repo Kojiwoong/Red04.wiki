@@ -67,6 +67,7 @@ Chromium은 Google 크롬이 구축 한 웹 브라우저입니다. 이는 경량
   
 Kubernetes는 여러 호스트에서 컨테이너 화 된 응용 프로그램을 관리하고 응용 프로그램의 배포, 유지 관리 및 확장을위한 메커니즘을 제공하는 클러스터 관리 시스템입니다. 이것은 응용프로그램을 구성하는 요소들을 쉽게 관리하고 발견할 수 있도록 논리적 단위로 그룹화합니다.  
   
+[Kubernetes](https://github.com/kubernetes/kubernetes)
 ***  
   
 *Firebase SDK*
@@ -76,6 +77,8 @@ Kubernetes는 여러 호스트에서 컨테이너 화 된 응용 프로그램을
   
 Firebase는 앱 개발, 성장 및 수익 창출에 도움이되는 통합 도구를 제공하는 앱 개발 플랫폼입니다. Firebase SDK를 사용하면 여러 플랫폼에서 직관적이고 관용적 인 방식으로 Firebase 서비스에 액세스 할 수 있습니다.  
   
+[Firebase SDK for ios](https://github.com/firebase/firebase-ios-sdk)
+[Firebase SDK for java script](https://github.com/firebase/firebase-js-sdk)
 ***  
   
 ***  
@@ -118,3 +121,7 @@ Dart는 Google에서 개발하고 Ecma가 표준으로 승인 한 프로그래�
 조화로운 모양과 느낌으로 모든 언어를 지원하는 것을 목표로하는 글꼴  
   
 컴퓨터로 텍스트를 렌더링 할 때 문자가 "두부"로 표시되는 경우가 있습니다 (예 : ࡠ). 귀하의 장치에 텍스트를 표시 할 글꼴이 없다는 것을 나타내는 작은 상자입니다.  
+
+[NotoFonts](https://github.com/googlei18n/noto-fonts)
+[NotoEmoji](https://github.com/googlei18n/noto-emoji)
+[NotoTools](https://github.com/googlei18n/nototools)
